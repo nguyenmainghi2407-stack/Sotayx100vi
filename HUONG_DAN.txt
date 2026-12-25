@@ -1,0 +1,39 @@
+HƯỚNG DẪN CÀI SỔ TAY X100VI LÊN IPHONE
+
+App cần được đưa lên một địa chỉ https:// MỘT LẦN. Mở thẳng file index.html
+trong app Tệp sẽ không cài được và không đọc offline được.
+
+== CÁCH 1: GITHUB PAGES (miễn phí, làm được trên iPhone) ==
+1. Trong app Tệp, chạm vào file ZIP để giải nén.
+2. Mở Safari, vào github.com, đăng ký hoặc đăng nhập.
+3. Tạo kho mới (New repository), đặt tên ví dụ "sotay", chọn Public.
+4. Chọn "uploading an existing file" (hoặc Add file > Upload files).
+5. Chọn TẤT CẢ file trong thư mục đã giải nén, rồi Commit changes.
+   File phải nằm ngay ở ngoài cùng của kho, không nằm trong thư mục con.
+6. Vào Settings > Pages > Source: Deploy from a branch > main, /(root) > Save.
+7. Đợi vài phút. Địa chỉ có dạng:  https://TEN-CUA-BAN.github.io/sotay/
+
+== CÁCH 2: NETLIFY DROP (nhanh nhất nếu có máy tính) ==
+1. Giải nén ZIP.
+2. Mở app.netlify.com/drop và kéo cả thư mục vào.
+3. Đăng ký tài khoản miễn phí để giữ lại đường link.
+
+== CÀI LÊN IPHONE ==
+1. Mở địa chỉ trên bằng Safari.
+2. Đợi hiện "Đã sẵn sàng đọc offline".
+3. Chạm nút Chia sẻ > "Thêm vào MH chính" (Add to Home Screen) > Thêm.
+4. Mở app từ biểu tượng mới MỘT LẦN khi còn mạng, đợi vài giây.
+5. Bật chế độ máy bay, mở lại để kiểm tra đọc offline.
+
+== GHI CHÚ CỦA BẠN ==
+- Ghi chú, đánh dấu, mẹo đã lưu chỉ nằm trên điện thoại này.
+- Hãy ghi chú TRONG APP ở màn hình chính, vì dữ liệu của app này và của tab
+  Safari tách riêng nhau.
+- Xoá app, xoá dữ liệu website hoặc đổi địa chỉ web có thể làm mất ghi chú.
+- Vào "Của tôi" > "Xuất sao lưu" thường xuyên, lưu file vào app Tệp.
+
+== RIÊNG TƯ ==
+- Đường link GitHub Pages / Netlify ai biết đều mở được.
+- Bản đầy đủ có ảnh mẫu chụp NGƯỜI KHÁC. Nếu chưa được họ đồng ý, hãy đăng
+  bản "khong_anh" (cùng nội dung chữ, không có ảnh).
+- Ghi chú của bạn không được tải lên mạng.
